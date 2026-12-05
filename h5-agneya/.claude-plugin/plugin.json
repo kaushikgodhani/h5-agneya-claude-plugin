@@ -10,6 +10,8 @@
   "homepage": "https://h5dash.agneya.io/claude",
   "repository": "https://github.com/kaushikgodhani/h5-agneya-claude-plugin",
   "privacyPolicyUrl": "https://h5dash.agneya.io/privacy",
+  "documentationUrl": "https://h5dash.agneya.io/claude",
+  "supportUrl": "https://github.com/kaushikgodhani/h5-agneya-claude-plugin/issues",
   "license": "MIT",
   "keywords": [
     "advertising",
