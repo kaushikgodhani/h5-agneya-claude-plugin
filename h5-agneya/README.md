@@ -31,9 +31,9 @@ Campaign changes are off until an admin allows them for you (Settings → Claude
 
 ## Your data
 
-- The connector shows Claude only what you can already see in the dashboard: names and numbers of your apps, websites and campaigns. Claude receives the tool answers to reply to you.
+- The connector shows Claude only what you can already see in the dashboard: names and numbers of your apps, websites and campaigns, and who is signed in (your name, email and role; for an admin also which member made each change through Claude). Claude receives the tool answers to reply to you.
 - The dashboard never shares your password or your ad accounts' keys with Claude.
-- The dashboard records each Claude question as a short log line (who, which tool, how long; not the answer) and every campaign change made through Claude (Settings → Claude → Changes).
+- The dashboard records each tool call as a short log line (who, which tool, whether it worked, how long; not your question or the answer) and every campaign change made through Claude (Settings → Claude → Changes).
 - Privacy policy: https://h5dash.agneya.io/privacy
 
 ## Support
