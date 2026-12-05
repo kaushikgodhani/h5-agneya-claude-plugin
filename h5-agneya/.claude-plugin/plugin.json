@@ -1,0 +1,24 @@
+{
+  "name": "h5-agneya",
+  "displayName": "H5 Agneya Dashboard",
+  "version": "1.0.0",
+  "description": "Ask Claude about your H5 Agneya dashboard: spend, earnings, profit and ROI of your apps, websites and campaigns (Google Ads, Meta, Snapchat), and make safe campaign changes you approve one by one.",
+  "author": {
+    "name": "Agneya",
+    "url": "https://h5dash.agneya.io"
+  },
+  "homepage": "https://h5dash.agneya.io/claude",
+  "repository": "https://github.com/kaushikgodhani/h5-agneya-claude-plugin",
+  "privacyPolicyUrl": "https://h5dash.agneya.io/privacy",
+  "license": "MIT",
+  "keywords": [
+    "advertising",
+    "campaigns",
+    "roi",
+    "google-ads",
+    "meta-ads",
+    "snapchat",
+    "ad-manager"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}
