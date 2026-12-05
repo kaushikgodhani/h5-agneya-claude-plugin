@@ -1,6 +1,6 @@
 # Agneya plugins for Claude
 
-This marketplace has one plugin, **H5 Agneya Dashboard** (`h5-agneya`). It connects Claude to the H5 Agneya dashboard, so dashboard members can ask about the spend, earnings, profit and ROI of their apps and campaigns, and make campaign changes they approve one by one. See [h5-agneya/README.md](h5-agneya/README.md).
+This marketplace has one plugin, **H5 Agneya Dashboard** (`h5-agneya`). It connects Claude to the H5 Agneya dashboard, so dashboard members can ask about the spend, earnings, profit and ROI of their apps and campaigns, and make campaign changes within the dashboard's limits (by default a daily budget of at most ₹10,000 per campaign and 20 changes per member a day). See [h5-agneya/README.md](h5-agneya/README.md).
 
 ## Install
 
