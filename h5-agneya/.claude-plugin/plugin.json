@@ -1,8 +1,8 @@
 {
   "name": "h5-agneya",
   "displayName": "H5 Agneya Dashboard",
-  "version": "1.0.0",
-  "description": "Ask Claude about your H5 Agneya dashboard: spend, earnings, profit and ROI of your apps, websites and campaigns (Google Ads, Meta, Snapchat), and make safe campaign changes you approve one by one.",
+  "version": "1.0.1",
+  "description": "Ask Claude about your H5 Agneya dashboard: spend, earnings, profit and ROI of your apps, websites and campaigns (Google Ads, Meta, Snapchat). Campaign changes (pause/start, daily budget, target cost) are off until an admin allows them, and the dashboard caps them: a daily budget of at most ₹10,000 per campaign and 20 changes per member a day by default (an admin can set at most ₹1,000,000 and 500).",
   "author": {
     "name": "Agneya",
     "url": "https://h5dash.agneya.io"
