@@ -1,0 +1,17 @@
+{
+  "name": "agneya",
+  "owner": {
+    "name": "Agneya",
+    "url": "https://h5dash.agneya.io"
+  },
+  "metadata": {
+    "description": "Claude plugins for members of the H5 Agneya dashboard."
+  },
+  "plugins": [
+    {
+      "name": "h5-agneya",
+      "source": "./h5-agneya",
+      "description": "Ask Claude about your H5 Agneya dashboard: spend, earnings, profit and ROI of your apps and campaigns, plus safe campaign changes you approve one by one."
+    }
+  ]
+}
