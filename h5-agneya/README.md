@@ -1,6 +1,6 @@
 # H5 Agneya Dashboard for Claude
 
-Ask Claude about your H5 Agneya dashboard in plain words: how much your apps and websites spent and earned, the profit and ROI of each Google Ads, Meta and Snapchat campaign, which campaigns lose money, and which UTM text to use. If your admin allows it, Claude can also pause or start a campaign, or change its daily budget or target cost (CPI), but only after it shows you the exact change and you say yes.
+Ask Claude about your H5 Agneya dashboard in plain words: how much your apps and websites spent and earned, the profit and ROI of each Google Ads, Meta and Snapchat campaign, which campaigns lose money, and which UTM text to use. If your admin allows it, Claude can also pause or start a campaign, or change its daily budget or target cost (CPI). In a chat it shows you the exact change and waits for your yes. The dashboard caps every change: see [Campaign changes and spending limits](#campaign-changes-and-spending-limits).
 
 This plugin is for members of an H5 Agneya dashboard. You need a dashboard account to use it.
 
@@ -27,7 +27,17 @@ In Claude (claude.ai or the desktop app), add it from the plugin directory or wi
 2. Ask, for example: "How did yesterday go?", "Which campaigns lost money this week?", "Pause campaign 123456".
 3. To end the connection, press **Disconnect** in the dashboard: Settings → Claude.
 
-Campaign changes are off until an admin allows them for you (Settings → Claude → Members) and you allow them on your connection. The dashboard itself enforces the limits: a highest daily budget per campaign and a number of changes per day. Pausing, a lower budget and a lower target cost always pass. Snapchat campaigns and campaign creation are not possible through Claude.
+## Campaign changes and spending limits
+
+Campaign changes are off until an admin allows them for you (Settings → Claude → Members) and you allow them on your connection. Only pause / start, the daily budget and the target cost can be changed (Google Ads: all three; Meta: pause / start and budget). Snapchat campaigns and creating campaigns are not possible through Claude.
+
+In a chat, Claude checks each change with the ad network, shows you the values before and after, and applies it only after your yes. If you set up an automation in Claude (for example a scheduled task) that tells it to change campaigns, it can act without asking each time. Either way, the dashboard enforces these ceilings itself on every change:
+
+- **Daily budget per campaign: ₹10,000 by default.** A change that starts a campaign, raises its daily budget or raises its target cost is refused if the campaign's daily budget would be above the ceiling. An admin can set the ceiling from ₹100 to at most ₹1,000,000 a day (Settings → Claude). Budgets in other currencies are converted to rupees first. A campaign without one daily budget the dashboard can read (for example a lifetime budget) cannot be started or raised through Claude.
+- **Changes per member: 20 a day by default** (India time). An admin can set 1 to at most 500.
+- Pausing, a lower budget and a lower target cost always pass the money ceiling (they still count as changes).
+- Ad networks may spend somewhat more than the daily budget on a single day under their own rules (Google Ads: up to twice), averaging out over the month. Ad spend is billed by the ad networks to your own ad accounts, as always.
+- Claude shows the ceilings that apply to you (`get_overview`); the dashboard shows them in Settings → Claude, and lists every change in Settings → Claude → Changes.
 
 ## Your data
 
