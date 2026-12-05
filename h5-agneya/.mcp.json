@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "h5-agneya": {
+      "type": "http",
+      "url": "https://h5dash.agneya.io/api/mcp"
+    }
+  }
+}
