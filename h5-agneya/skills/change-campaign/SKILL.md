@@ -5,7 +5,7 @@ description: Safely pauses or starts an H5 Agneya campaign, or changes its daily
 
 # Change a campaign safely
 
-Only these changes are possible through Claude: pause or start a campaign, a new daily budget, and (Google Ads only) a new target cost (CPI or CPA). Meta allows pause / start and budget. Snapchat campaigns cannot be changed through Claude. Creating campaigns is not possible.
+Only these changes are possible through Claude: pause or start a campaign, a new daily budget, and (Google Ads only) a new target cost (CPI or CPA). Meta allows pause / start and budget. Snapchat campaigns cannot be changed through Claude. To make a new Meta campaign, use the `create-meta-campaign` skill.
 
 ## Steps (one campaign at a time)
 
